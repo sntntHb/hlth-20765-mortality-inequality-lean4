@@ -1,6 +1,7 @@
 # HLTH-20765: Formal Mathematical Foundations of Social Inequalities in Mortality (Lean 4)
 
 [![Verify Lean 4](https://github.com/sntntHb/hlth-20765-mortality-inequality-lean4/actions/workflows/verify-lean4.yml/badge.svg)](https://github.com/sntntHb/hlth-20765-mortality-inequality-lean4/actions/workflows/verify-lean4.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25323458.svg)](https://doi.org/10.5281/zenodo.25323458)
 
 Machine-checked, standalone **Lean 4** (`leanprover/lean4:v4.36.0`, zero external dependencies, `Init`-only) resolution of the open theoretical questions in **HLTH-20765** (*"A New Research Agenda for Social Inequalities in Mortality: Challenges and Open Questions"*, *Population and Development Review*, 2025, `doi:10.1111/padr.12717`).
 
@@ -40,3 +41,9 @@ python3 verify_all.py
 - `lean-toolchain`: Pins `leanprover/lean4:v4.36.0`.
 - `MortalityInequalityResolution.lean`: Complete standalone Lean 4 formalization of Theorems 1–4.
 - `verify_all.py`: Independent randomized and exact-rational verification suite.
+
+## Citation & DOI
+- **Zenodo Record:** https://zenodo.org/records/25323458
+- **Version DOI (`v1.0.0`):** `10.5281/zenodo.25323458`
+- **Concept DOI (all versions):** `10.5281/zenodo.25323457`
+- See `CITATION.cff` for machine-readable citation metadata.
