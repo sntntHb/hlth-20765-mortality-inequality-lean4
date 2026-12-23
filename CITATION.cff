@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-title: "Pure Lean 4 Formal Resolution of HLTH-20765: Mathematical Foundations of Social Inequalities in Mortality"
+title: "Lean 4 Mathematical Model Formalization for HLTH-20765: HLTH-20765: Formal Mathematical Foundations of Social Inequalities in Mortality (Lean 4)"
 message: "If you use this Lean 4 formalization or verification suite, please cite it as below."
 type: software
 authors:
-  - alias: sntntHb
-    name: sntntHb
+  - family-names: "Takeyama"
+    given-names: "Keito"
 repository-code: "https://github.com/sntntHb/hlth-20765-mortality-inequality-lean4"
 doi: "10.5281/zenodo.25323458"
 license: MIT

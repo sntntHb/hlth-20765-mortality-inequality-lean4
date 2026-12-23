@@ -1,0 +1,26 @@
+{
+  "title": "Lean 4 Mathematical Model Formalization for HLTH-20765: HLTH-20765: Formal Mathematical Foundations of Social Inequalities in Mortality (Lean 4)",
+  "description": "<p>This repository provides a machine-checked Lean 4 mathematical model formalization motivated by <strong>HLTH-20765</strong> (<em>A New Research Agenda for Social Inequalities in Mortality: Challenges and Open Questions</em>, <em>Population and Development Review</em>, 2025, DOI: 10.1111/padr.12717). It formalizes idealized mathematical structures related to <strong>HLTH-20765: Formal Mathematical Foundations of Social Inequalities in Mortality (Lean 4)</strong>; it is a theoretical formalization and does not claim to resolve empirical, clinical, or policy open questions of the source literature.</p><p>Over an arbitrary ordered field <code>K</code>, 4 main theorems are proved: (1) <code>lifespan_variance_exact_decomposition</code> (lifespan variance exact decomposition) establishes <code>totalVar p q x = withinVar p q x + betweenVar p q x</code>; (2) <code>between_group_popoviciu_ceiling</code> (between group popoviciu ceiling) establishes <code>let m</code>; (3) <code>between_group_popoviciu_exact_attainment</code> (between group popoviciu exact attainment) establishes <code>let p : Fin 2 → K</code>; (4) <code>lifespan_compression_gap_variance_divergence_witness</code> (lifespan compression gap variance divergence witness) establishes <code>let gap1</code>. A concrete exact-rational witness <code>bereavement_amplification_witness</code> over <code>RatQ</code> verifies <code>qBarL (mkQ 3 100) (mkQ 1 100) (mkQ 9 10) = mkQ 7 250 ∧ qBarH (mkQ 3 100) (mkQ 1 100) (mkQ 9 10) = mkQ 3 250 ∧ mkQ 11 100 &lt; bereavProb (mkQ 7 250) 10 − bereavProb (mkQ 3 250) 10</code>.</p><p>All proofs are machine-checked in <code>MortalityInequalityResolution.lean</code> (1,819 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20765-mortality-inequality-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "public health",
+    "hlth",
+    "mortality",
+    "inequality"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1111/padr.12717",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ]
+}
